@@ -13,6 +13,6 @@ dependencies:
   version: 1.15.0-rc.5
 - name: onecx-user-profile-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 1.14.0-rc.3
-digest: sha256:ee89de89498677d4dce8a56edf41cb46685c0d5bdbac97287720d16864c1a9ca
-generated: "2026-11-24T18:41:34.565603278Z"
+  version: 1.14.0-rc.4
+digest: sha256:43dc1b77c0633d2c7a1ec2b826153b04ab424f7bf9a14e3442b30bbaedab7a8f
+generated: "2026-11-30T17:27:25.235519406Z"
