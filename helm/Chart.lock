@@ -10,9 +10,9 @@ dependencies:
   version: 1.14.0-rc.8
 - name: onecx-user-profile-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 1.15.0-rc.5
+  version: 1.15.0-rc.8
 - name: onecx-user-profile-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.14.0-rc.4
-digest: sha256:0362246b17eb9605c5db6f1401066dd0bfac7260ba0fc3cbad399ad935a9b749
-generated: "2026-12-03T12:31:13.687748652Z"
+digest: sha256:4f0b42dab886ed47f68c795e8a6a6234aa61e67e74e76e5dc3a027c92bf95120
+generated: "2026-12-03T13:03:00.949871819Z"
