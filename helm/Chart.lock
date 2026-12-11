@@ -7,12 +7,12 @@ dependencies:
   version: 1.15.0-rc.11
 - name: onecx-user-profile-avatar-svc
   repository: oci://ghcr.io/onecx/charts
-  version: 1.14.0-rc.11
+  version: 1.14.0-rc.12
 - name: onecx-user-profile-bff
   repository: oci://ghcr.io/onecx/charts
   version: 1.15.0-rc.11
 - name: onecx-user-profile-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.14.0-rc.5
-digest: sha256:d4240c0cc60253604327519859de1c3f7ee3db79f23f1a3aae6b74aeb1dd73c3
-generated: "2026-12-09T21:36:49.288003209Z"
+digest: sha256:b5e3c5c522485fc93002e9e9fe7934ebe227e5eda94ebc8a454039fbc47dd64b
+generated: "2026-12-11T15:39:53.785514559Z"
